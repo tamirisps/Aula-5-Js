@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Financeiro </title>
+</head>
+<body>
+   <h1>Simulador de Economia Mensal</h1>
+   <p>Quanto você vai guardar por mês (R$)?</p>
+   <input type="number" id="valorMensal" placeholder="Exemplo: 50 reais">
+   <p>Por quantos meses você quer poupar?</p>
+   <input type="number" id="meses" placeholder="Exemplo: 12 reais">
+   <button onclick="calcular()">Simular Plano</button>
+   <div id="resultado"></div>
+   <script>
+    function calcular(){
+        let valor = document.getElementById("valorMensal").value;
+        let res = document.getElementById("resultado");
+        res.innerHTML="<h3>Seu Plano de Economia:</h3>";
+        for(let i=1;i <=tempo;i++){
+            let totalAcumulado=valor*i;
+            res.innerHTML+="Mês"+ i + "Você terá acumulado<b>R$" +totalAcumulado+"</b><br>";s
+        }
+    }
+   </script>
+</body>
+</html>
